@@ -1,20 +1,20 @@
 <p align="center">
-  <img alt="DegenHive on Robinhood Chain and Solana" src="./cover.png" width="100%">
+  <img alt="DegenHive" src="./cover.png" width="100%">
 </p>
 
 # DegenHive
 
-**An open protocol for meme communities on tokenized stocks, on Robinhood Chain and Solana.**
+**AI-native trading vaults, PropAMM liquidity, Desks, memecoins, and DGV on Robinhood Chain and Hyperliquid.**
 
-Hold memecoins and baskets of tokenized stocks in your Desk and earn a share of every trade others make. Stake a Lab's token to share its daily DGV and its fees, and earn points in the Lab's own app: a game, an AI agent, quests, anything a developer vibe-codes.
+DegenHive brings tokenized stock liquidity, community memecoins, and autonomous AI-managed trading vaults together under one cross-chain protocol powered by DGV.
 
 | | |
 |---|---|
-| **Desk** | Your account. What it holds earns holder yield. |
-| **Stacks** | Managed baskets of tokenized stocks, always redeemable for the stocks. |
-| **Memes** | Memecoins that launch on a curve, graduate into a locked pool and pay their holders. |
-| **Labs** | Communities on one token: stake to earn, play the Lab's app for points. |
-| **Characters** | 11,111 Stingvestors on Robinhood Chain and 11,111 Fangvestors on Solana. |
-| **DGV** | One token on both chains. The Comb only ever buys it; lockers earn ETH and SOL. |
+| **Desks** | Your protocol account on Robinhood Chain — trade, hold tokenized stocks and memecoins, and earn yield. |
+| **PropAMM Pools** | Proprietary AMM liquidity pools for tokenized stocks with dynamic quoting and LP rewards. |
+| **Vaults & Forecasting** | Permissionless AI-native trading vaults on Hyperliquid (HyperEVM) with on-chain forecasting markets and slashable bonds. |
+| **Memes** | Fair-launch memecoins on bonding curves that graduate into locked liquidity pools. |
+| **Stingvestors** | Protocol character NFTs with on-chain boosts, traits, and provenance. |
+| **DGV** | Cross-chain protocol token across Robinhood Chain and Hyperliquid; lockers share protocol yield and fee rebates. |
 
-**Read more:** [Whitepaper](https://docs.degenhive.ai) · [App](https://degenhive.ai) · [X](https://x.com/DegenHive)
+**Links:** [Docs](https://docs.degenhive.ai) · [App](https://degenhive.ai) · [X](https://x.com/DegenHive)
